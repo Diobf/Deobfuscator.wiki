@@ -1,1 +1,1 @@
-Welcome to the Deobfuscator wiki!
+Welcome to the Diobfuscator wiki!
