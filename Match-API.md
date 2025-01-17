@@ -65,7 +65,7 @@ invokevirtual java/lang/String.isEmpty ()Z # Matches only invoke() - different m
 invokestatic java/lang/Math.abs (I)I      # Does not match - different class
 ```
 
-### FieldMatch 
+### FieldMatch
 Matches field accesses:
 ```java
 Match match = FieldMatch.getStatic() // Static field access
@@ -82,6 +82,10 @@ getstatic java/lang/System.err Ljava/io/PrintStream;  # Does not match - differe
 ```
 
 ### SequenceMatch
+
+> [!WARNING]
+> `SequenceMatch` should not be used for complex pattern matching. Instead, it is recommended to use `FrameMatch` instead as it is more flexible and resilient to slight changes in obfuscation.
+
 Matches sequence of instructions:
 ```java
 Match match = SequenceMatch.of(
@@ -121,6 +125,7 @@ Match match = MethodMatch.invokeVirtual()
 
 MatchContext result = match.matchResult(insnContext);
 LdcInsnNode ldcInsnNode = (LdcInsnNode) result.captures().get("println-msg").insn();
+
 System.out.println("println message: " + ldcInsnNode.cst);
 ```
 
@@ -189,7 +194,7 @@ ireturn
 ```
 
 ### Other Examples
-You can see other example inside transformers. Here are some examples:
+You can see other examples inside transformers. Here are some examples:
 - [ZelixLongEncryptionMPCTransformer](https://github.com/narumii/Deobfuscator/blob/master/deobfuscator-transformers/src/main/java/uwu/narumi/deobfuscator/core/other/impl/zkm/ZelixLongEncryptionMPCTransformer.java)
 - [ZelixParametersTransformer](https://github.com/narumii/Deobfuscator/blob/master/deobfuscator-transformers/src/main/java/uwu/narumi/deobfuscator/core/other/impl/zkm/ZelixParametersTransformer.java)
 - [ZelixUselessTryCatchRemoverTransformer](https://github.com/narumii/Deobfuscator/blob/master/deobfuscator-transformers/src/main/java/uwu/narumi/deobfuscator/core/other/impl/zkm/ZelixUselessTryCatchRemoverTransformer.java)
