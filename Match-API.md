@@ -84,7 +84,7 @@ getstatic java/lang/System.err Ljava/io/PrintStream;  # Does not match - differe
 ### SequenceMatch
 
 > [!WARNING]
-> `SequenceMatch` should not be used for complex pattern matching. Instead, it is recommended to use `FrameMatch` instead as it is more flexible and resilient to slight changes in obfuscation.
+> `SequenceMatch` should not be used for complex pattern matching. Instead, it is recommended to use `FrameMatch` as it is more flexible and resilient to slight changes in obfuscation.
 
 Matches sequence of instructions:
 ```java
