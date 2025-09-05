@@ -4,7 +4,7 @@ Welcome! We are glad that you want to contribute to our deobfuscator.
 
 1. **[Getting Started](https://github.com/narumii/Deobfuscator/wiki/1.-Getting-Started)**
 2. **[Java Bytecode Basics](https://github.com/narumii/Deobfuscator/wiki/2.-Some-basics-about-java-bytecode)**
-3. **[Creating Own Transformer](https://github.com/narumii/Deobfuscator/wiki/3.-Creating-your-own-Transformer)**
+3. **[Creating your own Transformer](https://github.com/narumii/Deobfuscator/wiki/3.-Creating-your-own-Transformer)**
    1. **[Frames and Stack Analysis](https://github.com/narumii/Deobfuscator/wiki/3.1.-Frames)**
    2. **[Match API](https://github.com/narumii/Deobfuscator/wiki/3.2.-Match-API)**
 4. **[Understanding Tests System](https://github.com/narumii/Deobfuscator/wiki/4.-Understanding-Tests-System)**
