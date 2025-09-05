@@ -1,3 +1,5 @@
+**[Home](https://github.com/narumii/Deobfuscator/wiki)**
+
 ## 📖 Table of contents
 
 1. **[Getting Started](https://github.com/narumii/Deobfuscator/wiki/1.-Getting-Started)**
